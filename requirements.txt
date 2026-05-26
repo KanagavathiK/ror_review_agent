@@ -1,0 +1,7 @@
+langchain>=0.2.16
+langchain-openai>=0.1.22
+openai>=1.40.0
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+python-dotenv>=1.0.1
+numpy>=1.26.0
